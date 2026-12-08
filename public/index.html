@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UserHub API · Developer overview</title><link rel="stylesheet" href="/style.css"><script defer src="/status.js"></script></head>
+<body><header><strong><span class="logo">U</span> UserHub</strong><span>Developer overview</span></header>
+<main><section><p class="eyebrow">REST API &nbsp;/&nbsp; v1.0.0</p><h1>UserHub API</h1>
+<p class="intro">Create, find, and update fictional user records through one versioned JSON API.</p>
+<a class="button" href="/api-docs/">Explore Swagger docs &rarr;</a>
+<div class="stack"><span>Node.js</span><span>Express</span><span>In-memory storage</span></div></section>
+<aside><h2>Connection</h2><p id="health" role="status">Checking server…</p><small>Base path</small><code>/api/v1</code><a href="/openapi.json">OpenAPI specification &nearr;</a></aside>
+<section class="routes"><h2>Endpoint reference</h2><table><thead><tr><th>Method</th><th>Path</th><th>Operation</th></tr></thead><tbody>
+<tr><td><b class="GET">GET</b></td><td><code>/</code></td><td>Welcome</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/health</code></td><td>Check server health</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/api/v1</code></td><td>API information</td></tr>
+<tr><td><b class="POST">POST</b></td><td><code>/api/v1/users</code></td><td>Create a user</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/api/v1/users</code></td><td>List and filter users</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/api/v1/users/search</code></td><td>Search by name or email</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/api/v1/users/stats</code></td><td>Summarize ages</td></tr>
+<tr><td><b class="GET">GET</b></td><td><code>/api/v1/users/:id</code></td><td>Retrieve a user</td></tr>
+<tr><td><b class="PUT">PUT</b></td><td><code>/api/v1/users/:id</code></td><td>Replace a user</td></tr>
+<tr><td><b class="PATCH">PATCH</b></td><td><code>/api/v1/users/:id</code></td><td>Edit a user</td></tr>
+<tr><td><b class="DELETE">DELETE</b></td><td><code>/api/v1/users/:id</code></td><td>Delete a user</td></tr>
+</tbody></table></section></main><footer>SaiKet Systems · Full Stack Development Internship · Task 4<br>Developer: Bikesh Prasad Sah Teli · GitHub repository: pending</footer></body></html>
